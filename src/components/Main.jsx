@@ -120,14 +120,14 @@ export default function MainContent() {
   }
   return (
     <main className="mainContent">
-      <h2>Tenzies 🎲</h2>
+      <h2 className="header">Tenzies 🎲</h2>
       <div className="counter">
         {" "}
         {lostGame
           ? "You Lost"
           : `You have ${counter} ${counter === 1 ? "Move" : "Moves"}`}
       </div>
-      <p>
+      <p className="gameInstructions">
         Roll until all dice are the same. Click each die to freeze it all at its
         current value between rolls
       </p>
