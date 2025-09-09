@@ -1,0 +1,41 @@
+.mainContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.gridContent {
+  padding: 15px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  background: #fff;
+  box-shadow: 1px 2px 2px rgba(0, 0, 0, 0.15);
+  border-radius: 5px;
+}
+.divBtn {
+  margin-top: 30px;
+}
+.rollBtn {
+  background: #5035ff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #fff;
+  font-family: sans-serif;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  clip-path: rect(0, 0, 0, 0);
+  overflow: hidden;
+  white-space: nowrap;
+  border: 0;
+}
